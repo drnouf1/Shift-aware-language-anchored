@@ -1,0 +1,4160 @@
+{
+"aerial>ground|target|image|saga-wise": {
+"mean": 0.03163325658375478,
+"lo": 0.014416943513770425,
+"hi": 0.049415132812563774,
+"p_le0": 0.0001,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-lp_fused": {
+"mean": 0.006671143682706005,
+"lo": -0.01635429621697513,
+"hi": 0.03030335314551604,
+"p_le0": 0.2878,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-zeroshot": {
+"mean": 0.050233779453154395,
+"lo": 0.030851666083338176,
+"hi": 0.06973228238829199,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-lp_app": {
+"mean": 0.0551792268059131,
+"lo": 0.03528717526111016,
+"hi": 0.07591489935492161,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-teacher": {
+"mean": 0.02063102350638075,
+"lo": 0.004225792022353545,
+"hi": 0.03793601466501092,
+"p_le0": 0.0058,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-src_mlp": {
+"mean": 0.05646903466943014,
+"lo": 0.028990931730247187,
+"hi": 0.08302107685448264,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-dann": {
+"mean": 0.09855618887855416,
+"lo": -0.002992487957302454,
+"hi": 0.19376495469472513,
+"p_le0": 0.0352,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-coral": {
+"mean": 0.08323285787436877,
+"lo": 0.03889738919740013,
+"hi": 0.16602174354370688,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-pseudo": {
+"mean": 0.2928646627547347,
+"lo": 0.23385900068447954,
+"hi": 0.37390973816206824,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-im": {
+"mean": 0.17462658805978867,
+"lo": 0.1191540640812755,
+"hi": 0.2117075796069356,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-clip_adapter": {
+"mean": 0.10227435120120532,
+"lo": 0.07357182142144245,
+"hi": 0.13328624329059935,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-saga_deep": {
+"mean": 0.19656747268893343,
+"lo": 0.1565276725946522,
+"hi": 0.24603531387978986,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-saga_noadmit": {
+"mean": 0.0,
+"lo": 0.0,
+"hi": 0.0,
+"p_le0": 1.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-saga_srcgeo": {
+"mean": 0.010349443960542336,
+"lo": -0.005661497349759395,
+"hi": 0.026811048822745234,
+"p_le0": 0.1072,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-wise_t": {
+"mean": 0.021559982775557884,
+"lo": 0.005321681549305335,
+"hi": 0.038747091501917276,
+"p_le0": 0.0042,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-lp_fused_t": {
+"mean": 0.006671143682706005,
+"lo": -0.01635429621697513,
+"hi": 0.03030335314551604,
+"p_le0": 0.2878,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-lp_app_t": {
+"mean": 0.042444041550447745,
+"lo": 0.02346604332544907,
+"hi": 0.06283709040455135,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-src_mlp_t": {
+"mean": 0.02819796812063182,
+"lo": -0.012268972319084406,
+"hi": 0.06118269618510402,
+"p_le0": 0.0989,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-dann_t": {
+"mean": 0.0740320746159957,
+"lo": 0.04031113825450111,
+"hi": 0.10587644342083602,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-coral_t": {
+"mean": 0.08149645156341487,
+"lo": 0.025546817997309026,
+"hi": 0.15526353406290286,
+"p_le0": 0.0002,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-pseudo_t": {
+"mean": 0.14991365199656173,
+"lo": 0.1123674533858371,
+"hi": 0.19399756454149045,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-im_t": {
+"mean": 0.10141671565012951,
+"lo": 0.06264104419530024,
+"hi": 0.13870187007884244,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-clip_adapter_t": {
+"mean": 0.06846997512676253,
+"lo": 0.03745842830011106,
+"hi": 0.10098969865054834,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-transclip_zs": {
+"mean": 0.0350814615895539,
+"lo": 0.016147701769525534,
+"hi": 0.05475753986013003,
+"p_le0": 0.0001,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-transclip_zs_t": {
+"mean": 0.0339187308863927,
+"lo": 0.014423909000358864,
+"hi": 0.05358477125316376,
+"p_le0": 0.0006,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-transclip_wise": {
+"mean": 0.024960185490682418,
+"lo": 0.00726422698686729,
+"hi": 0.04324309761353041,
+"p_le0": 0.0032,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-tda": {
+"mean": 0.04281991675325656,
+"lo": 0.023951545210975533,
+"hi": 0.06194568916004742,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-tda_t": {
+"mean": 0.04483713712718736,
+"lo": 0.024680045884724312,
+"hi": 0.0655221870836692,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-mt_adv": {
+"mean": 0.07548089848688418,
+"lo": 0.0025625845132910448,
+"hi": 0.1152786325136531,
+"p_le0": 0.0161,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-mt_adv_t": {
+"mean": 0.07123459660699456,
+"lo": 0.04138397688144615,
+"hi": 0.10589136171768622,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-xview": {
+"mean": 0.38846496408332054,
+"lo": 0.35362091624958,
+"hi": 0.4193232036691182,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-xview_t": {
+"mean": 0.3139658568474383,
+"lo": 0.27477928700095655,
+"hi": 0.3482194233194448,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga-saga_kappa": {
+"mean": -0.0002135674663602094,
+"lo": -0.0024822043491348976,
+"hi": 0.0015677640507122386,
+"p_le0": 0.896,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-wise": {
+"mean": 0.031846824050114984,
+"lo": 0.014417051355255294,
+"hi": 0.049787844486323715,
+"p_le0": 0.0001,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-lp_fused": {
+"mean": 0.006884711149066214,
+"lo": -0.01625940476548208,
+"hi": 0.03074480654578757,
+"p_le0": 0.2836,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-zeroshot": {
+"mean": 0.0504473469195146,
+"lo": 0.030886019657072876,
+"hi": 0.07023654685527471,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-lp_app": {
+"mean": 0.0553927942722733,
+"lo": 0.035344628189311056,
+"hi": 0.07642587860365661,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-teacher": {
+"mean": 0.02084459097274096,
+"lo": 0.004248542633038036,
+"hi": 0.03840873597183709,
+"p_le0": 0.006,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-src_mlp": {
+"mean": 0.05668260213579035,
+"lo": 0.029627562419036912,
+"hi": 0.08306719121713997,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-dann": {
+"mean": 0.09876975634491438,
+"lo": -0.002992487957302454,
+"hi": 0.19376495469472513,
+"p_le0": 0.0352,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-coral": {
+"mean": 0.08344642534072896,
+"lo": 0.03875709495628596,
+"hi": 0.16602174354370688,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-pseudo": {
+"mean": 0.2930782302210949,
+"lo": 0.2341324795952629,
+"hi": 0.3736828666626274,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-im": {
+"mean": 0.1748401555261489,
+"lo": 0.1191540640812755,
+"hi": 0.21162447961113565,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-clip_adapter": {
+"mean": 0.10248791866756553,
+"lo": 0.07316286218065518,
+"hi": 0.13416487154109022,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-saga_deep": {
+"mean": 0.1967810401552936,
+"lo": 0.1565276725946522,
+"hi": 0.24740463755393696,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-saga_noadmit": {
+"mean": 0.0002135674663602094,
+"lo": -0.0015677640507122392,
+"hi": 0.0024822043491348976,
+"p_le0": 0.7546,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-saga_srcgeo": {
+"mean": 0.010563011426902547,
+"lo": -0.00566023605509261,
+"hi": 0.02739135303821561,
+"p_le0": 0.105,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-wise_t": {
+"mean": 0.021773550241918092,
+"lo": 0.005275271012450292,
+"hi": 0.03916059536212136,
+"p_le0": 0.0043,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-lp_fused_t": {
+"mean": 0.006884711149066214,
+"lo": -0.01625940476548208,
+"hi": 0.03074480654578757,
+"p_le0": 0.2836,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-lp_app_t": {
+"mean": 0.04265760901680795,
+"lo": 0.023648020147192753,
+"hi": 0.06299458905633437,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-src_mlp_t": {
+"mean": 0.028411535586992033,
+"lo": -0.012268972319084406,
+"hi": 0.061757291394566205,
+"p_le0": 0.0989,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-dann_t": {
+"mean": 0.07424564208235591,
+"lo": 0.04049027378014695,
+"hi": 0.10574756599403602,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-coral_t": {
+"mean": 0.08171001902977508,
+"lo": 0.025581765217896926,
+"hi": 0.15526353406290286,
+"p_le0": 0.0002,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-pseudo_t": {
+"mean": 0.1501272194629219,
+"lo": 0.11227547726692153,
+"hi": 0.19403145103574454,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-im_t": {
+"mean": 0.10163028311648972,
+"lo": 0.06363372914329934,
+"hi": 0.13870187007884244,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-clip_adapter_t": {
+"mean": 0.06868354259312275,
+"lo": 0.038747314138198395,
+"hi": 0.10102642987498581,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-transclip_zs": {
+"mean": 0.035295029055914105,
+"lo": 0.016096288060136372,
+"hi": 0.05533019158204804,
+"p_le0": 0.0001,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-transclip_zs_t": {
+"mean": 0.03413229835275291,
+"lo": 0.01449060036463343,
+"hi": 0.054112885189407954,
+"p_le0": 0.0006,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-transclip_wise": {
+"mean": 0.025173752957042626,
+"lo": 0.0073364790070702905,
+"hi": 0.04380749881958182,
+"p_le0": 0.0032,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-tda": {
+"mean": 0.043033484219616766,
+"lo": 0.024105629221121493,
+"hi": 0.062304477468690854,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-tda_t": {
+"mean": 0.04505070459354756,
+"lo": 0.02476416790889984,
+"hi": 0.06615544800953707,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-mt_adv": {
+"mean": 0.07569446595324439,
+"lo": 0.0037582447369194447,
+"hi": 0.1151904708694488,
+"p_le0": 0.0132,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-mt_adv_t": {
+"mean": 0.07144816407335478,
+"lo": 0.04182172749138273,
+"hi": 0.1058952494018324,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-xview": {
+"mean": 0.38867853154968074,
+"lo": 0.35362091624958,
+"hi": 0.4197403012901611,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-xview_t": {
+"mean": 0.3141794243137985,
+"lo": 0.27481651493240333,
+"hi": 0.34850927763566625,
+"p_le0": 0.0,
+"n_clusters": 855
+},
+"aerial>ground|target|image|saga_kappa-saga": {
+"mean": 0.0002135674663602094,
+"lo": -0.0015677640507122392,
+"hi": 0.0024822043491348976,
+"p_le0": 0.7546,
+"n_clusters": 855
+},
+"aerial>ground|target|sequence|saga-wise": {
+"mean": 0.03163325658375478,
+"lo": 0.01004792229747453,
+"hi": 0.05807002124833975,
+"p_le0": 0.0022,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-lp_fused": {
+"mean": 0.006671143682706005,
+"lo": -0.02529211191110716,
+"hi": 0.0422639040387081,
+"p_le0": 0.3307,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-zeroshot": {
+"mean": 0.050233779453154395,
+"lo": 0.02274199461958999,
+"hi": 0.07839343299537382,
+"p_le0": 0.0003,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-lp_app": {
+"mean": 0.0551792268059131,
+"lo": 0.029478800823260373,
+"hi": 0.08730528797584526,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-teacher": {
+"mean": 0.02063102350638075,
+"lo": -0.00021410914386677242,
+"hi": 0.047591448447455345,
+"p_le0": 0.0266,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-src_mlp": {
+"mean": 0.05646903466943014,
+"lo": 0.024234241035042937,
+"hi": 0.09277885203249349,
+"p_le0": 0.0002,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-dann": {
+"mean": 0.09855618887855416,
+"lo": -0.01467775042070607,
+"hi": 0.21336485968516108,
+"p_le0": 0.0606,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-coral": {
+"mean": 0.08323285787436877,
+"lo": 0.024842204981130905,
+"hi": 0.17668184897814146,
+"p_le0": 0.0007,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-pseudo": {
+"mean": 0.2928646627547347,
+"lo": 0.18422047242584852,
+"hi": 0.3915649435365389,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-im": {
+"mean": 0.17462658805978867,
+"lo": 0.11296850441176173,
+"hi": 0.22784139279434168,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-clip_adapter": {
+"mean": 0.10227435120120532,
+"lo": 0.06328252885421268,
+"hi": 0.14898093884487762,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-saga_deep": {
+"mean": 0.19656747268893343,
+"lo": 0.15143065006370643,
+"hi": 0.25272904911778854,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-saga_noadmit": {
+"mean": 0.0,
+"lo": 0.0,
+"hi": 0.0,
+"p_le0": 1.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-saga_srcgeo": {
+"mean": 0.010349443960542336,
+"lo": -0.007311033211880691,
+"hi": 0.03378499314313207,
+"p_le0": 0.1274,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-wise_t": {
+"mean": 0.021559982775557884,
+"lo": 0.001463606619227781,
+"hi": 0.044534688522034,
+"p_le0": 0.017,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-lp_fused_t": {
+"mean": 0.006671143682706005,
+"lo": -0.02529211191110716,
+"hi": 0.0422639040387081,
+"p_le0": 0.3307,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-lp_app_t": {
+"mean": 0.042444041550447745,
+"lo": 0.01884585301707817,
+"hi": 0.07171340035004099,
+"p_le0": 0.0001,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-src_mlp_t": {
+"mean": 0.02819796812063182,
+"lo": -0.016980007078381272,
+"hi": 0.07521102222880774,
+"p_le0": 0.1219,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-dann_t": {
+"mean": 0.0740320746159957,
+"lo": 0.028755862869382642,
+"hi": 0.1250562490306221,
+"p_le0": 0.0006,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-coral_t": {
+"mean": 0.08149645156341487,
+"lo": 0.01910405083825504,
+"hi": 0.16811599214903467,
+"p_le0": 0.0015,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-pseudo_t": {
+"mean": 0.14991365199656173,
+"lo": 0.09307221822471777,
+"hi": 0.20863806159738127,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-im_t": {
+"mean": 0.10141671565012951,
+"lo": 0.057439246737882664,
+"hi": 0.14952448237496513,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-clip_adapter_t": {
+"mean": 0.06846997512676253,
+"lo": 0.03394194434427609,
+"hi": 0.11160961106329438,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-transclip_zs": {
+"mean": 0.0350814615895539,
+"lo": 0.007579611910922215,
+"hi": 0.06376207003183461,
+"p_le0": 0.0065,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-transclip_zs_t": {
+"mean": 0.0339187308863927,
+"lo": 0.009586123856632892,
+"hi": 0.061744832032944064,
+"p_le0": 0.004,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-transclip_wise": {
+"mean": 0.024960185490682418,
+"lo": 0.0004107340452867956,
+"hi": 0.05559756070720532,
+"p_le0": 0.0226,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-tda": {
+"mean": 0.04281991675325656,
+"lo": 0.01673858843287715,
+"hi": 0.06954514490330588,
+"p_le0": 0.0011,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-tda_t": {
+"mean": 0.04483713712718736,
+"lo": 0.01796047770805199,
+"hi": 0.07085928012694102,
+"p_le0": 0.0009,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-mt_adv": {
+"mean": 0.07548089848688418,
+"lo": -0.0012955385680625449,
+"hi": 0.12642810967907453,
+"p_le0": 0.0279,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-mt_adv_t": {
+"mean": 0.07123459660699456,
+"lo": 0.03417650729000503,
+"hi": 0.1184934813937272,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-xview": {
+"mean": 0.38846496408332054,
+"lo": 0.32138112944693836,
+"hi": 0.43892765901508446,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-xview_t": {
+"mean": 0.3139658568474383,
+"lo": 0.24543839725503094,
+"hi": 0.37043937014105344,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga-saga_kappa": {
+"mean": -0.0002135674663602094,
+"lo": -0.0022384876220954337,
+"hi": 0.0014602736095333817,
+"p_le0": 0.903,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-wise": {
+"mean": 0.031846824050114984,
+"lo": 0.010189505237366872,
+"hi": 0.05819803519833662,
+"p_le0": 0.0023,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-lp_fused": {
+"mean": 0.006884711149066214,
+"lo": -0.02529211191110716,
+"hi": 0.04259286427583698,
+"p_le0": 0.3256,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-zeroshot": {
+"mean": 0.0504473469195146,
+"lo": 0.02305041219375562,
+"hi": 0.07855011697919177,
+"p_le0": 0.0003,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-lp_app": {
+"mean": 0.0553927942722733,
+"lo": 0.029615237492403933,
+"hi": 0.08768429870798444,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-teacher": {
+"mean": 0.02084459097274096,
+"lo": 2.0499474082425035e-06,
+"hi": 0.047651950249543176,
+"p_le0": 0.025,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-src_mlp": {
+"mean": 0.05668260213579035,
+"lo": 0.024526128392893552,
+"hi": 0.09274244369245402,
+"p_le0": 0.0002,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-dann": {
+"mean": 0.09876975634491438,
+"lo": -0.01467775042070607,
+"hi": 0.213377369648954,
+"p_le0": 0.0606,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-coral": {
+"mean": 0.08344642534072896,
+"lo": 0.024970843391056034,
+"hi": 0.17668184897814146,
+"p_le0": 0.0007,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-pseudo": {
+"mean": 0.2930782302210949,
+"lo": 0.18423828542313053,
+"hi": 0.3914285956780209,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-im": {
+"mean": 0.1748401555261489,
+"lo": 0.11296850441176173,
+"hi": 0.22778005294488865,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-clip_adapter": {
+"mean": 0.10248791866756553,
+"lo": 0.06325865272623934,
+"hi": 0.1495166866992087,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-saga_deep": {
+"mean": 0.1967810401552936,
+"lo": 0.15143065006370643,
+"hi": 0.25369484431995487,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-saga_noadmit": {
+"mean": 0.0002135674663602094,
+"lo": -0.0014602736095333853,
+"hi": 0.0022384876220954333,
+"p_le0": 0.749,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-saga_srcgeo": {
+"mean": 0.010563011426902547,
+"lo": -0.007347478898667553,
+"hi": 0.034028286723485825,
+"p_le0": 0.1246,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-wise_t": {
+"mean": 0.021773550241918092,
+"lo": 0.0015339477075610982,
+"hi": 0.044850332761759606,
+"p_le0": 0.0166,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-lp_fused_t": {
+"mean": 0.006884711149066214,
+"lo": -0.02529211191110716,
+"hi": 0.04259286427583698,
+"p_le0": 0.3256,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-lp_app_t": {
+"mean": 0.04265760901680795,
+"lo": 0.01894537709787333,
+"hi": 0.0720034542557302,
+"p_le0": 0.0001,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-src_mlp_t": {
+"mean": 0.028411535586992033,
+"lo": -0.01698486176647677,
+"hi": 0.0754304667968596,
+"p_le0": 0.122,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-dann_t": {
+"mean": 0.07424564208235591,
+"lo": 0.028858770215136723,
+"hi": 0.12476303321567969,
+"p_le0": 0.0006,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-coral_t": {
+"mean": 0.08171001902977508,
+"lo": 0.01919486151211429,
+"hi": 0.16811599214903467,
+"p_le0": 0.0015,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-pseudo_t": {
+"mean": 0.1501272194629219,
+"lo": 0.0932256466005527,
+"hi": 0.20905661570576092,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-im_t": {
+"mean": 0.10163028311648972,
+"lo": 0.05837493174515136,
+"hi": 0.14931601361469835,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-clip_adapter_t": {
+"mean": 0.06868354259312275,
+"lo": 0.03503169299504078,
+"hi": 0.11158646822335318,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-transclip_zs": {
+"mean": 0.035295029055914105,
+"lo": 0.0077378970814259065,
+"hi": 0.06395159999419628,
+"p_le0": 0.0064,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-transclip_zs_t": {
+"mean": 0.03413229835275291,
+"lo": 0.009830687868896638,
+"hi": 0.062044588729533945,
+"p_le0": 0.0041,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-transclip_wise": {
+"mean": 0.025173752957042626,
+"lo": 0.0004780487961822798,
+"hi": 0.055794887852597896,
+"p_le0": 0.022,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-tda": {
+"mean": 0.043033484219616766,
+"lo": 0.017185388114635526,
+"hi": 0.06971714703353905,
+"p_le0": 0.001,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-tda_t": {
+"mean": 0.04505070459354756,
+"lo": 0.018062756184928218,
+"hi": 0.07133132313397285,
+"p_le0": 0.0008,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-mt_adv": {
+"mean": 0.07569446595324439,
+"lo": 3.57907905282902e-05,
+"hi": 0.1263798816464919,
+"p_le0": 0.0249,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-mt_adv_t": {
+"mean": 0.07144816407335478,
+"lo": 0.034629401741515665,
+"hi": 0.1183222532010051,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-xview": {
+"mean": 0.38867853154968074,
+"lo": 0.3214977492895656,
+"hi": 0.43930222981052747,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-xview_t": {
+"mean": 0.3141794243137985,
+"lo": 0.245792135088982,
+"hi": 0.3707018639587708,
+"p_le0": 0.0,
+"n_clusters": 92
+},
+"aerial>ground|target|sequence|saga_kappa-saga": {
+"mean": 0.0002135674663602094,
+"lo": -0.0014602736095333853,
+"hi": 0.0022384876220954333,
+"p_le0": 0.749,
+"n_clusters": 92
+},
+"aerial>ground|ground_conf|image|saga-wise": {
+"mean": 0.06588234514148199,
+"lo": 0.03521189063332716,
+"hi": 0.10476276197132446,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-lp_fused": {
+"mean": 0.021176010977015537,
+"lo": -0.011682769686703036,
+"hi": 0.06297464430282627,
+"p_le0": 0.1143,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-zeroshot": {
+"mean": 0.1089634178816931,
+"lo": 0.07604646375918078,
+"hi": 0.15088188358004231,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-lp_app": {
+"mean": 0.04196361644849138,
+"lo": 0.007947677967380976,
+"hi": 0.08134346431219998,
+"p_le0": 0.0082,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-teacher": {
+"mean": 0.04313335633993058,
+"lo": 0.011106070862600455,
+"hi": 0.08231650980403415,
+"p_le0": 0.0041,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-src_mlp": {
+"mean": 0.11852309099298357,
+"lo": 0.07322820119063041,
+"hi": 0.1637312370109282,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-dann": {
+"mean": 0.1488609995108199,
+"lo": 0.011764500308198356,
+"hi": 0.3590091206104448,
+"p_le0": 0.0067,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-coral": {
+"mean": 0.2248972837053788,
+"lo": 0.16305177473430718,
+"hi": 0.32910072122275746,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-pseudo": {
+"mean": 0.13031427021865227,
+"lo": 0.07943148698173043,
+"hi": 0.17520792732158427,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-im": {
+"mean": 0.1840138506923997,
+"lo": 0.13974775965009845,
+"hi": 0.22813811638984421,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-clip_adapter": {
+"mean": 0.05762354707400663,
+"lo": 0.012676608814685885,
+"hi": 0.11114535601480076,
+"p_le0": 0.0045,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-saga_deep": {
+"mean": 0.17076351250418567,
+"lo": 0.10211554763021924,
+"hi": 0.2420094510027352,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-saga_noadmit": {
+"mean": 0.0,
+"lo": 0.0,
+"hi": 0.0,
+"p_le0": 1.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-saga_srcgeo": {
+"mean": 0.04842403051315518,
+"lo": 0.01835650109092425,
+"hi": 0.0877803853544835,
+"p_le0": 0.0005,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-wise_t": {
+"mean": 0.0619971726443012,
+"lo": 0.02742449183072447,
+"hi": 0.10426032470448139,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-lp_fused_t": {
+"mean": 0.021176010977015537,
+"lo": -0.011682769686703036,
+"hi": 0.06297464430282627,
+"p_le0": 0.1143,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-lp_app_t": {
+"mean": 0.0616003910696004,
+"lo": 0.027980769812068873,
+"hi": 0.10190927767301088,
+"p_le0": 0.0002,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-src_mlp_t": {
+"mean": 0.08623819250477313,
+"lo": 0.04098536007260653,
+"hi": 0.13474129322564515,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-dann_t": {
+"mean": 0.1967587323749411,
+"lo": 0.132805825806655,
+"hi": 0.26360567508416494,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-coral_t": {
+"mean": 0.19448872646015208,
+"lo": 0.11288850261712513,
+"hi": 0.27604707717389954,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-pseudo_t": {
+"mean": 0.08478589087048441,
+"lo": 0.02758442548541236,
+"hi": 0.13931463314218773,
+"p_le0": 0.0016,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-im_t": {
+"mean": 0.15175660118688147,
+"lo": 0.11330478577393026,
+"hi": 0.19098707636669873,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-clip_adapter_t": {
+"mean": 0.044280608058478534,
+"lo": -0.00791061429781466,
+"hi": 0.10236516872096536,
+"p_le0": 0.0515,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-transclip_zs": {
+"mean": 0.08967595515864084,
+"lo": 0.05575859656334854,
+"hi": 0.13097277706535448,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-transclip_zs_t": {
+"mean": 0.09254210907503495,
+"lo": 0.05617994082738763,
+"hi": 0.13476247746911083,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-transclip_wise": {
+"mean": 0.08802353997621774,
+"lo": 0.05371697728647538,
+"hi": 0.1309173450076738,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-tda": {
+"mean": 0.11022140847401425,
+"lo": 0.07516789125080296,
+"hi": 0.14887003847350924,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-tda_t": {
+"mean": 0.12246938212640394,
+"lo": 0.08852226193655355,
+"hi": 0.1616768318738409,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-mt_adv": {
+"mean": 0.06445788607908724,
+"lo": 0.0007243315874855804,
+"hi": 0.13305385781029014,
+"p_le0": 0.0236,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-mt_adv_t": {
+"mean": 0.07512122929704967,
+"lo": 0.02200950516249052,
+"hi": 0.13647070687151072,
+"p_le0": 0.0016,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-xview": {
+"mean": 0.1427052856852923,
+"lo": 0.10028416048010648,
+"hi": 0.189385064467264,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-xview_t": {
+"mean": 0.1208312078875853,
+"lo": 0.07347962286060777,
+"hi": 0.16550011097673384,
+"p_le0": 0.0001,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga-saga_kappa": {
+"mean": 0.0007231430155103524,
+"lo": 0.0,
+"hi": 0.00507958140941475,
+"p_le0": 0.7439,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-wise": {
+"mean": 0.06515920212597164,
+"lo": 0.03443853421335628,
+"hi": 0.103574928473068,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-lp_fused": {
+"mean": 0.020452867961505184,
+"lo": -0.01231524374484177,
+"hi": 0.061678680097995264,
+"p_le0": 0.1225,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-zeroshot": {
+"mean": 0.10824027486618275,
+"lo": 0.07508094089787257,
+"hi": 0.14944609870177303,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-lp_app": {
+"mean": 0.041240473432981026,
+"lo": 0.007279108231814775,
+"hi": 0.08012121186496245,
+"p_le0": 0.0093,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-teacher": {
+"mean": 0.04241021332442023,
+"lo": 0.010365167012562647,
+"hi": 0.08107733733361062,
+"p_le0": 0.0051,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-src_mlp": {
+"mean": 0.11779994797747322,
+"lo": 0.07294732343796151,
+"hi": 0.16297715468328283,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-dann": {
+"mean": 0.14813785649530956,
+"lo": 0.011764500308198356,
+"hi": 0.3590091206104448,
+"p_le0": 0.0067,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-coral": {
+"mean": 0.22417414068986843,
+"lo": 0.16132852116559934,
+"hi": 0.32910072122275746,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-pseudo": {
+"mean": 0.12959112720314192,
+"lo": 0.07764188673503845,
+"hi": 0.1740615899621612,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-im": {
+"mean": 0.18329070767688935,
+"lo": 0.1383804241232788,
+"hi": 0.22790074250075631,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-clip_adapter": {
+"mean": 0.05690040405849628,
+"lo": 0.012219010339855637,
+"hi": 0.10996373015380032,
+"p_le0": 0.0047,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-saga_deep": {
+"mean": 0.17004036948867532,
+"lo": 0.10211554763021924,
+"hi": 0.2416565885662496,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-saga_noadmit": {
+"mean": -0.0007231430155103524,
+"lo": -0.005079581409414752,
+"hi": 0.0,
+"p_le0": 1.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-saga_srcgeo": {
+"mean": 0.047700887497644825,
+"lo": 0.017531590172188614,
+"hi": 0.08645039546617622,
+"p_le0": 0.0006,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-wise_t": {
+"mean": 0.061274029628790846,
+"lo": 0.02686578883810213,
+"hi": 0.10310023647870595,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-lp_fused_t": {
+"mean": 0.020452867961505184,
+"lo": -0.01231524374484177,
+"hi": 0.061678680097995264,
+"p_le0": 0.1225,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-lp_app_t": {
+"mean": 0.06087724805409005,
+"lo": 0.027258893617885364,
+"hi": 0.10091661068480678,
+"p_le0": 0.0002,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-src_mlp_t": {
+"mean": 0.08551504948926278,
+"lo": 0.039192265751904536,
+"hi": 0.13463303776209265,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-dann_t": {
+"mean": 0.19603558935943075,
+"lo": 0.13150038839338735,
+"hi": 0.26357202156026793,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-coral_t": {
+"mean": 0.19376558344464173,
+"lo": 0.11169815455206641,
+"hi": 0.27604707717389954,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-pseudo_t": {
+"mean": 0.08406274785497406,
+"lo": 0.02578028627030159,
+"hi": 0.1381251534669802,
+"p_le0": 0.002,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-im_t": {
+"mean": 0.15103345817137112,
+"lo": 0.11240878159772222,
+"hi": 0.19019897532810093,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-clip_adapter_t": {
+"mean": 0.04355746504296818,
+"lo": -0.00791061429781466,
+"hi": 0.10132401901793278,
+"p_le0": 0.0519,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-transclip_zs": {
+"mean": 0.08895281214313049,
+"lo": 0.05508430437929078,
+"hi": 0.1300711492557451,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-transclip_zs_t": {
+"mean": 0.0918189660595246,
+"lo": 0.0555739876838337,
+"hi": 0.13344028049305767,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-transclip_wise": {
+"mean": 0.08730039696070739,
+"lo": 0.05287135560529056,
+"hi": 0.1295812370997192,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-tda": {
+"mean": 0.1094982654585039,
+"lo": 0.07391729652800114,
+"hi": 0.14773876301568648,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-tda_t": {
+"mean": 0.12174623911089359,
+"lo": 0.08732189495625987,
+"hi": 0.16028524471940947,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-mt_adv": {
+"mean": 0.06373474306357689,
+"lo": 0.0007243315874855804,
+"hi": 0.13213616261758632,
+"p_le0": 0.0236,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-mt_adv_t": {
+"mean": 0.07439808628153932,
+"lo": 0.02200950516249052,
+"hi": 0.13478720538401603,
+"p_le0": 0.0016,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-xview": {
+"mean": 0.14198214266978196,
+"lo": 0.09953813559268802,
+"hi": 0.18846090099517007,
+"p_le0": 0.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-xview_t": {
+"mean": 0.12010806487207495,
+"lo": 0.07288519656095059,
+"hi": 0.164843642264909,
+"p_le0": 0.0001,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|image|saga_kappa-saga": {
+"mean": -0.0007231430155103524,
+"lo": -0.005079581409414752,
+"hi": 0.0,
+"p_le0": 1.0,
+"n_clusters": 465
+},
+"aerial>ground|ground_conf|sequence|saga-wise": {
+"mean": 0.06588234514148199,
+"lo": 0.02441557054878872,
+"hi": 0.11479903558506024,
+"p_le0": 0.0009,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-lp_fused": {
+"mean": 0.021176010977015537,
+"lo": -0.015752472701896118,
+"hi": 0.07794890085226173,
+"p_le0": 0.1507,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-zeroshot": {
+"mean": 0.1089634178816931,
+"lo": 0.06291607531415455,
+"hi": 0.1671545843478762,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-lp_app": {
+"mean": 0.04196361644849138,
+"lo": -0.021094727232529045,
+"hi": 0.09783220029401919,
+"p_le0": 0.0826,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-teacher": {
+"mean": 0.04313335633993058,
+"lo": -0.004750804653815776,
+"hi": 0.0934328576907651,
+"p_le0": 0.0371,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-src_mlp": {
+"mean": 0.11852309099298357,
+"lo": 0.06684944397749337,
+"hi": 0.18790874954643236,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-dann": {
+"mean": 0.1488609995108199,
+"lo": 0.004078761700073342,
+"hi": 0.3670990482786079,
+"p_le0": 0.0183,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-coral": {
+"mean": 0.2248972837053788,
+"lo": 0.15236982456843842,
+"hi": 0.3427458155565606,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-pseudo": {
+"mean": 0.13031427021865227,
+"lo": 0.06243283591000502,
+"hi": 0.19675700775843175,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-im": {
+"mean": 0.1840138506923997,
+"lo": 0.12224534520886063,
+"hi": 0.25363252810256576,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-clip_adapter": {
+"mean": 0.05762354707400663,
+"lo": -0.0004226754219787905,
+"hi": 0.11752535976324421,
+"p_le0": 0.0258,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-saga_deep": {
+"mean": 0.17076351250418567,
+"lo": 0.09867384030938164,
+"hi": 0.2487716771351449,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-saga_noadmit": {
+"mean": 0.0,
+"lo": 0.0,
+"hi": 0.0,
+"p_le0": 1.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-saga_srcgeo": {
+"mean": 0.04842403051315518,
+"lo": 0.013497673767604796,
+"hi": 0.1005270449559473,
+"p_le0": 0.0019,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-wise_t": {
+"mean": 0.0619971726443012,
+"lo": 0.021900110604607424,
+"hi": 0.11524749895023632,
+"p_le0": 0.0014,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-lp_fused_t": {
+"mean": 0.021176010977015537,
+"lo": -0.015752472701896118,
+"hi": 0.07794890085226173,
+"p_le0": 0.1507,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-lp_app_t": {
+"mean": 0.0616003910696004,
+"lo": 0.018540651554855715,
+"hi": 0.10927904067243094,
+"p_le0": 0.0027,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-src_mlp_t": {
+"mean": 0.08623819250477313,
+"lo": 0.033355546348087045,
+"hi": 0.15456287360935195,
+"p_le0": 0.0007,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-dann_t": {
+"mean": 0.1967587323749411,
+"lo": 0.12680272124317687,
+"hi": 0.29089506268724585,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-coral_t": {
+"mean": 0.19448872646015208,
+"lo": 0.10174944524187474,
+"hi": 0.29557532005183745,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-pseudo_t": {
+"mean": 0.08478589087048441,
+"lo": 0.01577952532693595,
+"hi": 0.1539490904819773,
+"p_le0": 0.0099,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-im_t": {
+"mean": 0.15175660118688147,
+"lo": 0.10110781969501836,
+"hi": 0.2137065871328112,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-clip_adapter_t": {
+"mean": 0.044280608058478534,
+"lo": -0.035384037090470825,
+"hi": 0.11150088277401453,
+"p_le0": 0.1246,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-transclip_zs": {
+"mean": 0.08967595515864084,
+"lo": 0.04586363551884493,
+"hi": 0.14708671443562438,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-transclip_zs_t": {
+"mean": 0.09254210907503495,
+"lo": 0.050608418449772014,
+"hi": 0.14819891391550336,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-transclip_wise": {
+"mean": 0.08802353997621774,
+"lo": 0.04325845301974837,
+"hi": 0.14914754305128317,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-tda": {
+"mean": 0.11022140847401425,
+"lo": 0.06187800296624793,
+"hi": 0.16600365366045333,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-tda_t": {
+"mean": 0.12246938212640394,
+"lo": 0.07457617384435498,
+"hi": 0.1785116228358886,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-mt_adv": {
+"mean": 0.06445788607908724,
+"lo": -0.011646613034470692,
+"hi": 0.1462095645765319,
+"p_le0": 0.0535,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-mt_adv_t": {
+"mean": 0.07512122929704967,
+"lo": 0.010776611403212991,
+"hi": 0.14565640150287898,
+"p_le0": 0.0114,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-xview": {
+"mean": 0.1427052856852923,
+"lo": 0.07598853229893375,
+"hi": 0.21020489503139242,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-xview_t": {
+"mean": 0.1208312078875853,
+"lo": 0.05674216752051803,
+"hi": 0.1811995948854528,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga-saga_kappa": {
+"mean": 0.0007231430155103524,
+"lo": 0.0,
+"hi": 0.005310458357807754,
+"p_le0": 0.74,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-wise": {
+"mean": 0.06515920212597164,
+"lo": 0.023954033719585974,
+"hi": 0.1135393014127527,
+"p_le0": 0.0009,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-lp_fused": {
+"mean": 0.020452867961505184,
+"lo": -0.016538772822417076,
+"hi": 0.07716340805483972,
+"p_le0": 0.1603,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-zeroshot": {
+"mean": 0.10824027486618275,
+"lo": 0.0625042440372023,
+"hi": 0.16556178472146751,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-lp_app": {
+"mean": 0.041240473432981026,
+"lo": -0.021716838469303536,
+"hi": 0.09694213341745969,
+"p_le0": 0.086,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-teacher": {
+"mean": 0.04241021332442023,
+"lo": -0.004825092831184843,
+"hi": 0.09240648388045532,
+"p_le0": 0.0385,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-src_mlp": {
+"mean": 0.11779994797747322,
+"lo": 0.06644996955918292,
+"hi": 0.1872949994043448,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-dann": {
+"mean": 0.14813785649530956,
+"lo": 0.004078761700073342,
+"hi": 0.3670990482786079,
+"p_le0": 0.0183,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-coral": {
+"mean": 0.22417414068986843,
+"lo": 0.1509113969049955,
+"hi": 0.3427458155565606,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-pseudo": {
+"mean": 0.12959112720314192,
+"lo": 0.06148348209315455,
+"hi": 0.19602786612605877,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-im": {
+"mean": 0.18329070767688935,
+"lo": 0.12103541136898162,
+"hi": 0.25339646102399144,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-clip_adapter": {
+"mean": 0.05690040405849628,
+"lo": -0.0006293400239478767,
+"hi": 0.11699343389196938,
+"p_le0": 0.0262,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-saga_deep": {
+"mean": 0.17004036948867532,
+"lo": 0.09867384030938164,
+"hi": 0.24826098657742537,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-saga_noadmit": {
+"mean": -0.0007231430155103524,
+"lo": -0.0053104583578077545,
+"hi": 0.0,
+"p_le0": 1.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-saga_srcgeo": {
+"mean": 0.047700887497644825,
+"lo": 0.012743352546057666,
+"hi": 0.0991903685021679,
+"p_le0": 0.0021,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-wise_t": {
+"mean": 0.061274029628790846,
+"lo": 0.02126211630340474,
+"hi": 0.11440725025423185,
+"p_le0": 0.0015,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-lp_fused_t": {
+"mean": 0.020452867961505184,
+"lo": -0.016538772822417076,
+"hi": 0.07716340805483972,
+"p_le0": 0.1603,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-lp_app_t": {
+"mean": 0.06087724805409005,
+"lo": 0.017672053646324636,
+"hi": 0.10834374526038722,
+"p_le0": 0.0033,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-src_mlp_t": {
+"mean": 0.08551504948926278,
+"lo": 0.031788624552597865,
+"hi": 0.15439484377099846,
+"p_le0": 0.0008,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-dann_t": {
+"mean": 0.19603558935943075,
+"lo": 0.1262744568443779,
+"hi": 0.29056741023601174,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-coral_t": {
+"mean": 0.19376558344464173,
+"lo": 0.10090635876545379,
+"hi": 0.29557532005183745,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-pseudo_t": {
+"mean": 0.08406274785497406,
+"lo": 0.014609274301575688,
+"hi": 0.15320377888808676,
+"p_le0": 0.0108,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-im_t": {
+"mean": 0.15103345817137112,
+"lo": 0.10007138808182246,
+"hi": 0.21316238456879175,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-clip_adapter_t": {
+"mean": 0.04355746504296818,
+"lo": -0.03540473558509806,
+"hi": 0.11017048935628515,
+"p_le0": 0.126,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-transclip_zs": {
+"mean": 0.08895281214313049,
+"lo": 0.04559061570505668,
+"hi": 0.14578138164138996,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-transclip_zs_t": {
+"mean": 0.0918189660595246,
+"lo": 0.05039665377534818,
+"hi": 0.14657789946742855,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-transclip_wise": {
+"mean": 0.08730039696070739,
+"lo": 0.04284424935651561,
+"hi": 0.1481868449135516,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-tda": {
+"mean": 0.1094982654585039,
+"lo": 0.06129424987352233,
+"hi": 0.16472588657955836,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-tda_t": {
+"mean": 0.12174623911089359,
+"lo": 0.07410783837601342,
+"hi": 0.17752323258084352,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-mt_adv": {
+"mean": 0.06373474306357689,
+"lo": -0.011786857355364288,
+"hi": 0.1458489865501965,
+"p_le0": 0.0538,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-mt_adv_t": {
+"mean": 0.07439808628153932,
+"lo": 0.01076189951911323,
+"hi": 0.1450339109990269,
+"p_le0": 0.0114,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-xview": {
+"mean": 0.14198214266978196,
+"lo": 0.07551019797889526,
+"hi": 0.20956782704667484,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-xview_t": {
+"mean": 0.12010806487207495,
+"lo": 0.05642020832687689,
+"hi": 0.18048835965173857,
+"p_le0": 0.0,
+"n_clusters": 109
+},
+"aerial>ground|ground_conf|sequence|saga_kappa-saga": {
+"mean": -0.0007231430155103524,
+"lo": -0.0053104583578077545,
+"hi": 0.0,
+"p_le0": 1.0,
+"n_clusters": 109
+},
+"aerial>ground|voc_conf|image|saga-wise": {
+"mean": -0.0005679397130443186,
+"lo": -0.01787310899234421,
+"hi": 0.016899964597485093,
+"p_le0": 0.5182,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-lp_fused": {
+"mean": 0.07502807274976324,
+"lo": 0.05057298586077963,
+"hi": 0.10025194038627804,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-zeroshot": {
+"mean": 0.004686821660992368,
+"lo": -0.014583361965188552,
+"hi": 0.024150425224708588,
+"p_le0": 0.3127,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-lp_app": {
+"mean": 0.032104085214597664,
+"lo": 0.012439392013991628,
+"hi": 0.05252358483075806,
+"p_le0": 0.0007,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-teacher": {
+"mean": 0.0015296037790515804,
+"lo": -0.014774888437360042,
+"hi": 0.01836986338956218,
+"p_le0": 0.4278,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-src_mlp": {
+"mean": 0.13195641219032472,
+"lo": 0.09628747936583118,
+"hi": 0.17072979331414434,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-dann": {
+"mean": 0.14999557697709534,
+"lo": 0.06394898091812322,
+"hi": 0.24322758116474114,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-coral": {
+"mean": 0.15007499339774721,
+"lo": 0.10970524468050417,
+"hi": 0.19098440630949426,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-pseudo": {
+"mean": 0.11518955501142288,
+"lo": 0.06945370821435512,
+"hi": 0.17249400361270065,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-im": {
+"mean": 0.16255773051393527,
+"lo": 0.11049494847780267,
+"hi": 0.22512377314963677,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-clip_adapter": {
+"mean": 0.14076689302888162,
+"lo": 0.1094808496009367,
+"hi": 0.17437268750271082,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-saga_deep": {
+"mean": 0.16685403814333782,
+"lo": 0.1301663544741439,
+"hi": 0.20673240560521217,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-saga_noadmit": {
+"mean": 0.0,
+"lo": 0.0,
+"hi": 0.0,
+"p_le0": 1.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-saga_srcgeo": {
+"mean": -0.0005962951634657764,
+"lo": -0.015425654351705472,
+"hi": 0.015020562419287157,
+"p_le0": 0.5328,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-wise_t": {
+"mean": 0.0007695930563334397,
+"lo": -0.016259952032031212,
+"hi": 0.017698138630863412,
+"p_le0": 0.4619,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-lp_fused_t": {
+"mean": 0.07502807274976324,
+"lo": 0.05057298586077963,
+"hi": 0.10025194038627804,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-lp_app_t": {
+"mean": 0.03536248498707788,
+"lo": 0.01691359353111843,
+"hi": 0.055003396289885334,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-src_mlp_t": {
+"mean": 0.0825349345798865,
+"lo": 0.05197537488522757,
+"hi": 0.11445669770142733,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-dann_t": {
+"mean": 0.16833065153246915,
+"lo": 0.12210030825733749,
+"hi": 0.22069564691597968,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-coral_t": {
+"mean": 0.15953241618397945,
+"lo": 0.10903145538017314,
+"hi": 0.20486366362036992,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-pseudo_t": {
+"mean": 0.07878620808666674,
+"lo": 0.04290923692869358,
+"hi": 0.11628973865572602,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-im_t": {
+"mean": 0.127131738324251,
+"lo": 0.07840858601897448,
+"hi": 0.1721672950740034,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-clip_adapter_t": {
+"mean": 0.06377477428736597,
+"lo": 0.04046189120449441,
+"hi": 0.0880754049270577,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-transclip_zs": {
+"mean": -0.006713703448553554,
+"lo": -0.025096394200337168,
+"hi": 0.011843485132504359,
+"p_le0": 0.7602,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-transclip_zs_t": {
+"mean": 0.007664935303559761,
+"lo": -0.010952389123562034,
+"hi": 0.02654005640453396,
+"p_le0": 0.2086,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-transclip_wise": {
+"mean": -0.0012633122941510643,
+"lo": -0.01844638150244429,
+"hi": 0.015998262330840732,
+"p_le0": 0.5518,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-tda": {
+"mean": 0.006074173120669468,
+"lo": -0.013358149927234693,
+"hi": 0.02585368062735496,
+"p_le0": 0.2697,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-tda_t": {
+"mean": 0.01077605227318119,
+"lo": -0.008560770312072332,
+"hi": 0.030435507227947536,
+"p_le0": 0.1376,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-mt_adv": {
+"mean": 0.026031636496171618,
+"lo": -0.020888323582546293,
+"hi": 0.08314064559811517,
+"p_le0": 0.2129,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-mt_adv_t": {
+"mean": 0.0306915676142957,
+"lo": -0.003525386566234617,
+"hi": 0.07137952067463703,
+"p_le0": 0.042,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-xview": {
+"mean": 0.04426902118427771,
+"lo": 0.01423050064809431,
+"hi": 0.07666003966461771,
+"p_le0": 0.0028,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-xview_t": {
+"mean": 0.04147886500057529,
+"lo": 0.012391956885317143,
+"hi": 0.07217997710500491,
+"p_le0": 0.004,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga-saga_kappa": {
+"mean": -0.00022805711498514737,
+"lo": -0.0025089060741362605,
+"hi": 0.0016210240911907895,
+"p_le0": 0.8736,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-wise": {
+"mean": -0.0003398825980591713,
+"lo": -0.01763307893632992,
+"hi": 0.01725870339814261,
+"p_le0": 0.5095,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-lp_fused": {
+"mean": 0.07525612986474839,
+"lo": 0.050756271721022046,
+"hi": 0.1004237431953025,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-zeroshot": {
+"mean": 0.004914878775977516,
+"lo": -0.014200487096260078,
+"hi": 0.024375360469019305,
+"p_le0": 0.3061,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-lp_app": {
+"mean": 0.032332142329582814,
+"lo": 0.012742892911195625,
+"hi": 0.0529107000632638,
+"p_le0": 0.0006,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-teacher": {
+"mean": 0.0017576608940367278,
+"lo": -0.014558476062350011,
+"hi": 0.01858354629997764,
+"p_le0": 0.4153,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-src_mlp": {
+"mean": 0.13218446930530986,
+"lo": 0.09624332432501247,
+"hi": 0.17145063938530583,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-dann": {
+"mean": 0.15022363409208048,
+"lo": 0.06422549297001383,
+"hi": 0.24274539450576954,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-coral": {
+"mean": 0.15030305051273235,
+"lo": 0.11062396865718921,
+"hi": 0.1909793613714376,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-pseudo": {
+"mean": 0.11541761212640803,
+"lo": 0.06976348066042276,
+"hi": 0.17175351194594377,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-im": {
+"mean": 0.16278578762892043,
+"lo": 0.11124063713378658,
+"hi": 0.22512377314963677,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-clip_adapter": {
+"mean": 0.14099495014386676,
+"lo": 0.10972012672867201,
+"hi": 0.17445996302666492,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-saga_deep": {
+"mean": 0.167082095258323,
+"lo": 0.13016414370240442,
+"hi": 0.2072476843879039,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-saga_noadmit": {
+"mean": 0.00022805711498514737,
+"lo": -0.0016210240911907897,
+"hi": 0.002508906074136258,
+"p_le0": 0.7408,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-saga_srcgeo": {
+"mean": -0.00036823804848062913,
+"lo": -0.015219177326684374,
+"hi": 0.015119638271771828,
+"p_le0": 0.5181,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-wise_t": {
+"mean": 0.000997650171318587,
+"lo": -0.015812252833934573,
+"hi": 0.01789324428483349,
+"p_le0": 0.4519,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-lp_fused_t": {
+"mean": 0.07525612986474839,
+"lo": 0.050756271721022046,
+"hi": 0.1004237431953025,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-lp_app_t": {
+"mean": 0.03559054210206303,
+"lo": 0.016915100855244017,
+"hi": 0.05520395500079959,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-src_mlp_t": {
+"mean": 0.08276299169487164,
+"lo": 0.05211218935548073,
+"hi": 0.11459753695757725,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-dann_t": {
+"mean": 0.16855870864745431,
+"lo": 0.12266886413524121,
+"hi": 0.2212168888487037,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-coral_t": {
+"mean": 0.15976047329896462,
+"lo": 0.11010345747496651,
+"hi": 0.2042539989358321,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-pseudo_t": {
+"mean": 0.07901426520165189,
+"lo": 0.042650352700249375,
+"hi": 0.11673390533390467,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-im_t": {
+"mean": 0.12735979543923615,
+"lo": 0.07935590359640499,
+"hi": 0.17214388948156725,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-clip_adapter_t": {
+"mean": 0.06400283140235112,
+"lo": 0.04041787154777407,
+"hi": 0.0886824652513558,
+"p_le0": 0.0,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-transclip_zs": {
+"mean": -0.006485646333568407,
+"lo": -0.02494570845667077,
+"hi": 0.01207459052853852,
+"p_le0": 0.7523,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-transclip_zs_t": {
+"mean": 0.007892992418544909,
+"lo": -0.010843845747846602,
+"hi": 0.02699615698621042,
+"p_le0": 0.2007,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-transclip_wise": {
+"mean": -0.001035255179165917,
+"lo": -0.018164304698959226,
+"hi": 0.016316354443198195,
+"p_le0": 0.5418,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-tda": {
+"mean": 0.006302230235654615,
+"lo": -0.012913440484120383,
+"hi": 0.025854682264786242,
+"p_le0": 0.2604,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-tda_t": {
+"mean": 0.011004109388166339,
+"lo": -0.007857743882763687,
+"hi": 0.030598542507473354,
+"p_le0": 0.1304,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-mt_adv": {
+"mean": 0.026259693611156765,
+"lo": -0.02081674956601673,
+"hi": 0.08314064559811517,
+"p_le0": 0.2096,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-mt_adv_t": {
+"mean": 0.030919624729280847,
+"lo": -0.0037978394202311436,
+"hi": 0.07150078619273718,
+"p_le0": 0.0426,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-xview": {
+"mean": 0.04449707829926286,
+"lo": 0.013931801660721117,
+"hi": 0.07711228867152606,
+"p_le0": 0.0029,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-xview_t": {
+"mean": 0.041706922115560444,
+"lo": 0.012842833746758632,
+"hi": 0.07261392885769899,
+"p_le0": 0.0038,
+"n_clusters": 542
+},
+"aerial>ground|voc_conf|image|saga_kappa-saga": {
+"mean": 0.00022805711498514737,
+"lo": -0.0016210240911907897,
+"hi": 0.002508906074136258,
+"p_le0": 0.7408,
+"n_clusters": 542
+},
+"ground>aerial|target|image|saga-wise": {
+"mean": 0.0007641183808251295,
+"lo": -0.01507899399110765,
+"hi": 0.016807890429572432,
+"p_le0": 0.4595,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-lp_fused": {
+"mean": 0.1394901350097449,
+"lo": 0.11304129584027253,
+"hi": 0.1665598999170133,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-zeroshot": {
+"mean": 0.03166042599994989,
+"lo": 0.00937203155506367,
+"hi": 0.05407603096338679,
+"p_le0": 0.0023,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-lp_app": {
+"mean": 0.0631252094975262,
+"lo": 0.047819311809916415,
+"hi": 0.07922027361246452,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-teacher": {
+"mean": 0.0,
+"lo": 0.0,
+"hi": 0.0,
+"p_le0": 1.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-src_mlp": {
+"mean": 0.13181469497219855,
+"lo": 0.1009789079718674,
+"hi": 0.1640024310960973,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-dann": {
+"mean": 0.10633366212233794,
+"lo": 0.06586128421287125,
+"hi": 0.14193829851218948,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-coral": {
+"mean": 0.10650585236988723,
+"lo": 0.07437230664603536,
+"hi": 0.14422995466628055,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-pseudo": {
+"mean": 0.2942556579165623,
+"lo": 0.23782613601972724,
+"hi": 0.3339833918866684,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-im": {
+"mean": 0.08075432788395638,
+"lo": 0.05103619407504524,
+"hi": 0.11375066264527166,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-clip_adapter": {
+"mean": 0.14697684516798662,
+"lo": 0.12038478235598174,
+"hi": 0.17326980645420073,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-saga_deep": {
+"mean": 0.1806210180277624,
+"lo": 0.13080046085990366,
+"hi": 0.2208580025883686,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-saga_noadmit": {
+"mean": -0.012312804409834333,
+"lo": -0.028016972036056152,
+"hi": 0.0035903777628846115,
+"p_le0": 0.9372,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-saga_srcgeo": {
+"mean": 0.07164739676007525,
+"lo": 0.04848853575415757,
+"hi": 0.09548853500510114,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-wise_t": {
+"mean": -0.009058003105163692,
+"lo": -0.0220455020755367,
+"hi": 0.0037564086781768633,
+"p_le0": 0.9145,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-lp_fused_t": {
+"mean": 0.12536405468849265,
+"lo": 0.09829400276336572,
+"hi": 0.1527817124124872,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-lp_app_t": {
+"mean": 0.0631252094975262,
+"lo": 0.047819311809916415,
+"hi": 0.07922027361246452,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-src_mlp_t": {
+"mean": 0.126918614277933,
+"lo": 0.09769822589803001,
+"hi": 0.1568993878453744,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-dann_t": {
+"mean": 0.11585103224366314,
+"lo": 0.07320464535758912,
+"hi": 0.16130627808877773,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-coral_t": {
+"mean": 0.10650585236988723,
+"lo": 0.07437230664603536,
+"hi": 0.14422995466628055,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-pseudo_t": {
+"mean": 0.19287464585209768,
+"lo": 0.14422292159140002,
+"hi": 0.23377323814952009,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-im_t": {
+"mean": 0.07805546684734357,
+"lo": 0.040942837559008474,
+"hi": 0.11208685465337542,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-clip_adapter_t": {
+"mean": 0.0676450705627368,
+"lo": 0.04326786210407213,
+"hi": 0.09048869700238009,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-transclip_zs": {
+"mean": 0.04138407640582775,
+"lo": 0.0188480295621241,
+"hi": 0.06427968268496151,
+"p_le0": 0.0004,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-transclip_zs_t": {
+"mean": 0.040265674588066624,
+"lo": 0.018480230779134924,
+"hi": 0.06219329341795045,
+"p_le0": 0.0003,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-transclip_wise": {
+"mean": 0.014288276093723962,
+"lo": -0.006415695221531111,
+"hi": 0.03517795785204342,
+"p_le0": 0.0858,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-tda": {
+"mean": 0.028261309237963883,
+"lo": 0.005901504124191523,
+"hi": 0.05057214013256996,
+"p_le0": 0.0058,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-tda_t": {
+"mean": 0.029754140401181406,
+"lo": 0.00775328736478278,
+"hi": 0.051719303713491066,
+"p_le0": 0.0034,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-mt_adv": {
+"mean": 0.138042442403227,
+"lo": 0.10194387212155015,
+"hi": 0.17513785179467148,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-mt_adv_t": {
+"mean": 0.15119570918027989,
+"lo": 0.11451747755649523,
+"hi": 0.1919018346623504,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-xview": {
+"mean": 0.3044811415241848,
+"lo": 0.2723726203005379,
+"hi": 0.335325665357317,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-xview_t": {
+"mean": 0.2503021508941881,
+"lo": 0.21266661923642943,
+"hi": 0.2883812330924263,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga-saga_kappa": {
+"mean": -0.011798173288979785,
+"lo": -0.027155881999702484,
+"hi": 0.0037829869694872334,
+"p_le0": 0.934,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-wise": {
+"mean": 0.012562291669804914,
+"lo": -0.005805480899319223,
+"hi": 0.030598530486787637,
+"p_le0": 0.0842,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-lp_fused": {
+"mean": 0.1512883082987247,
+"lo": 0.1248606687423324,
+"hi": 0.1777740442183006,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-zeroshot": {
+"mean": 0.04345859928892968,
+"lo": 0.021368082549135674,
+"hi": 0.06498367992407877,
+"p_le0": 0.0002,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-lp_app": {
+"mean": 0.07492338278650598,
+"lo": 0.05613722189451848,
+"hi": 0.09444324757220796,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-teacher": {
+"mean": 0.011798173288979785,
+"lo": -0.0037829869694872343,
+"hi": 0.02715588199970248,
+"p_le0": 0.066,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-src_mlp": {
+"mean": 0.14361286826117836,
+"lo": 0.11227684522670732,
+"hi": 0.17707485502320489,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-dann": {
+"mean": 0.11813183541131773,
+"lo": 0.08027318726317857,
+"hi": 0.15172405026739127,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-coral": {
+"mean": 0.11830402565886702,
+"lo": 0.08655109344943887,
+"hi": 0.1535980812287003,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-pseudo": {
+"mean": 0.3060538312055421,
+"lo": 0.25450862424321924,
+"hi": 0.3421793747859264,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-im": {
+"mean": 0.09255250117293616,
+"lo": 0.06376476341217782,
+"hi": 0.12352298563974295,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-clip_adapter": {
+"mean": 0.15877501845696643,
+"lo": 0.13335497497942836,
+"hi": 0.1838216861673393,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-saga_deep": {
+"mean": 0.19241919131674218,
+"lo": 0.1463171561924781,
+"hi": 0.23247179446492286,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-saga_noadmit": {
+"mean": -0.0005146311208545473,
+"lo": -0.003669909138121777,
+"hi": 0.0016578934363710822,
+"p_le0": 0.7975,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-saga_srcgeo": {
+"mean": 0.08344557004905503,
+"lo": 0.06141140700789418,
+"hi": 0.10572215888788254,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-wise_t": {
+"mean": 0.002740170183816093,
+"lo": -0.014930794093162178,
+"hi": 0.019916868000758953,
+"p_le0": 0.3742,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-lp_fused_t": {
+"mean": 0.13716222797747243,
+"lo": 0.11087753491370442,
+"hi": 0.16424363678420065,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-lp_app_t": {
+"mean": 0.07492338278650598,
+"lo": 0.05613722189451848,
+"hi": 0.09444324757220796,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-src_mlp_t": {
+"mean": 0.1387167875669128,
+"lo": 0.10903546659886787,
+"hi": 0.16918980251128624,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-dann_t": {
+"mean": 0.12764920553264292,
+"lo": 0.08384866603347217,
+"hi": 0.17356628255488898,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-coral_t": {
+"mean": 0.11830402565886702,
+"lo": 0.08655109344943887,
+"hi": 0.1535980812287003,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-pseudo_t": {
+"mean": 0.20467281914107746,
+"lo": 0.15475544296992286,
+"hi": 0.2433404843086295,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-im_t": {
+"mean": 0.08985364013632335,
+"lo": 0.056037809506693285,
+"hi": 0.1240334709866811,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-clip_adapter_t": {
+"mean": 0.0794432438517166,
+"lo": 0.055123884097750236,
+"hi": 0.1025992453622471,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-transclip_zs": {
+"mean": 0.05318224969480754,
+"lo": 0.03030791399732782,
+"hi": 0.0762408537300488,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-transclip_zs_t": {
+"mean": 0.05206384787704641,
+"lo": 0.029842064212287252,
+"hi": 0.07386913513867874,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-transclip_wise": {
+"mean": 0.02608644938270375,
+"lo": 0.004841171685888982,
+"hi": 0.04733746030560874,
+"p_le0": 0.0081,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-tda": {
+"mean": 0.04005948252694367,
+"lo": 0.01811641619686525,
+"hi": 0.06167163418553532,
+"p_le0": 0.0001,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-tda_t": {
+"mean": 0.04155231369016119,
+"lo": 0.019564511775284923,
+"hi": 0.06278687084430815,
+"p_le0": 0.0001,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-mt_adv": {
+"mean": 0.14984061569220677,
+"lo": 0.1170785257821186,
+"hi": 0.18380350365949957,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-mt_adv_t": {
+"mean": 0.16299388246925967,
+"lo": 0.12791194649104567,
+"hi": 0.20442392132903164,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-xview": {
+"mean": 0.3162793148131646,
+"lo": 0.28365067869348504,
+"hi": 0.34613226084440807,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-xview_t": {
+"mean": 0.2621003241831679,
+"lo": 0.22480385129281474,
+"hi": 0.2988910467267388,
+"p_le0": 0.0,
+"n_clusters": 314
+},
+"ground>aerial|target|image|saga_kappa-saga": {
+"mean": 0.011798173288979785,
+"lo": -0.0037829869694872343,
+"hi": 0.02715588199970248,
+"p_le0": 0.066,
+"n_clusters": 314
+},
+"ground>aerial|target|sequence|saga-wise": {
+"mean": 0.0007641183808251295,
+"lo": -0.01662059351061927,
+"hi": 0.018694844535164342,
+"p_le0": 0.4564,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-lp_fused": {
+"mean": 0.1394901350097449,
+"lo": 0.1015754553596042,
+"hi": 0.1767706311190563,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-zeroshot": {
+"mean": 0.03166042599994989,
+"lo": 0.004488337552982361,
+"hi": 0.05620541491051304,
+"p_le0": 0.0117,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-lp_app": {
+"mean": 0.0631252094975262,
+"lo": 0.04412467021730515,
+"hi": 0.083451884721472,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-teacher": {
+"mean": 0.0,
+"lo": 0.0,
+"hi": 0.0,
+"p_le0": 1.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-src_mlp": {
+"mean": 0.13181469497219855,
+"lo": 0.0934208084959316,
+"hi": 0.1700505643038701,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-dann": {
+"mean": 0.10633366212233794,
+"lo": 0.05315724237961488,
+"hi": 0.15084813548721926,
+"p_le0": 0.0001,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-coral": {
+"mean": 0.10650585236988723,
+"lo": 0.06577050487315358,
+"hi": 0.1499291982008057,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-pseudo": {
+"mean": 0.2942556579165623,
+"lo": 0.23309719584614438,
+"hi": 0.33764319653760466,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-im": {
+"mean": 0.08075432788395638,
+"lo": 0.03881135393453366,
+"hi": 0.12415996982121667,
+"p_le0": 0.0002,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-clip_adapter": {
+"mean": 0.14697684516798662,
+"lo": 0.11752199759422059,
+"hi": 0.173804421538499,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-saga_deep": {
+"mean": 0.1806210180277624,
+"lo": 0.12163149643062418,
+"hi": 0.22841920430366533,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-saga_noadmit": {
+"mean": -0.012312804409834333,
+"lo": -0.031606531739258203,
+"hi": 0.008451864603815515,
+"p_le0": 0.874,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-saga_srcgeo": {
+"mean": 0.07164739676007525,
+"lo": 0.037408334981627156,
+"hi": 0.1066256265130023,
+"p_le0": 0.0001,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-wise_t": {
+"mean": -0.009058003105163692,
+"lo": -0.02373530585988854,
+"hi": 0.006101895889113951,
+"p_le0": 0.8845,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-lp_fused_t": {
+"mean": 0.12536405468849265,
+"lo": 0.08746321484018876,
+"hi": 0.16336103058833662,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-lp_app_t": {
+"mean": 0.0631252094975262,
+"lo": 0.04412467021730515,
+"hi": 0.083451884721472,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-src_mlp_t": {
+"mean": 0.126918614277933,
+"lo": 0.08885720067408243,
+"hi": 0.1651225701777258,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-dann_t": {
+"mean": 0.11585103224366314,
+"lo": 0.06492763507748775,
+"hi": 0.1674881364794733,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-coral_t": {
+"mean": 0.10650585236988723,
+"lo": 0.06577050487315358,
+"hi": 0.1499291982008057,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-pseudo_t": {
+"mean": 0.19287464585209768,
+"lo": 0.13721119560589484,
+"hi": 0.239368474800933,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-im_t": {
+"mean": 0.07805546684734357,
+"lo": 0.030798015526767804,
+"hi": 0.12028908933503958,
+"p_le0": 0.0003,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-clip_adapter_t": {
+"mean": 0.0676450705627368,
+"lo": 0.043544448242793306,
+"hi": 0.09140001914139055,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-transclip_zs": {
+"mean": 0.04138407640582775,
+"lo": 0.012821544886641348,
+"hi": 0.06797471260866539,
+"p_le0": 0.0019,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-transclip_zs_t": {
+"mean": 0.040265674588066624,
+"lo": 0.01488071606836662,
+"hi": 0.06377339554203053,
+"p_le0": 0.0015,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-transclip_wise": {
+"mean": 0.014288276093723962,
+"lo": -0.011417668960274274,
+"hi": 0.039314696388135506,
+"p_le0": 0.1364,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-tda": {
+"mean": 0.028261309237963883,
+"lo": 0.0016326185408984007,
+"hi": 0.052176268358784146,
+"p_le0": 0.0193,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-tda_t": {
+"mean": 0.029754140401181406,
+"lo": 0.0026377538845910324,
+"hi": 0.05399282137734647,
+"p_le0": 0.0171,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-mt_adv": {
+"mean": 0.138042442403227,
+"lo": 0.08025799466745515,
+"hi": 0.19261571672198097,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-mt_adv_t": {
+"mean": 0.15119570918027989,
+"lo": 0.0933929431041346,
+"hi": 0.20668560038744554,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-xview": {
+"mean": 0.3044811415241848,
+"lo": 0.26530876679719906,
+"hi": 0.3386062916848204,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-xview_t": {
+"mean": 0.2503021508941881,
+"lo": 0.20879409657098436,
+"hi": 0.2896157731883354,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga-saga_kappa": {
+"mean": -0.011798173288979785,
+"lo": -0.03061547256576719,
+"hi": 0.008743585434378516,
+"p_le0": 0.8682,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-wise": {
+"mean": 0.012562291669804914,
+"lo": -0.007959418640968769,
+"hi": 0.034166061337964564,
+"p_le0": 0.1272,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-lp_fused": {
+"mean": 0.1512883082987247,
+"lo": 0.11715457794144961,
+"hi": 0.18600379774822126,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-zeroshot": {
+"mean": 0.04345859928892968,
+"lo": 0.01471517676399737,
+"hi": 0.07093647830261525,
+"p_le0": 0.001,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-lp_app": {
+"mean": 0.07492338278650598,
+"lo": 0.05412169208125492,
+"hi": 0.0956448579632759,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-teacher": {
+"mean": 0.011798173288979785,
+"lo": -0.008743585434378528,
+"hi": 0.030615472565767188,
+"p_le0": 0.1318,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-src_mlp": {
+"mean": 0.14361286826117836,
+"lo": 0.10738434613599039,
+"hi": 0.1781259758181929,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-dann": {
+"mean": 0.11813183541131773,
+"lo": 0.0675718743543425,
+"hi": 0.1598349144276476,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-coral": {
+"mean": 0.11830402565886702,
+"lo": 0.07745713409661231,
+"hi": 0.1575819822684427,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-pseudo": {
+"mean": 0.3060538312055421,
+"lo": 0.24969070343703154,
+"hi": 0.34718799718583787,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-im": {
+"mean": 0.09255250117293616,
+"lo": 0.05066897062198457,
+"hi": 0.13649356820845948,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-clip_adapter": {
+"mean": 0.15877501845696643,
+"lo": 0.133878671464702,
+"hi": 0.18006760857115475,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-saga_deep": {
+"mean": 0.19241919131674218,
+"lo": 0.14041704470167699,
+"hi": 0.23679554873950434,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-saga_noadmit": {
+"mean": -0.0005146311208545473,
+"lo": -0.0036168908963911004,
+"hi": 0.0016566709900359459,
+"p_le0": 0.7993,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-saga_srcgeo": {
+"mean": 0.08344557004905503,
+"lo": 0.05430208023346462,
+"hi": 0.11211233325288761,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-wise_t": {
+"mean": 0.002740170183816093,
+"lo": -0.01942379126496834,
+"hi": 0.024833859555224075,
+"p_le0": 0.4402,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-lp_fused_t": {
+"mean": 0.13716222797747243,
+"lo": 0.10470902810589577,
+"hi": 0.17016599999437815,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-lp_app_t": {
+"mean": 0.07492338278650598,
+"lo": 0.05412169208125492,
+"hi": 0.0956448579632759,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-src_mlp_t": {
+"mean": 0.1387167875669128,
+"lo": 0.10376314148297433,
+"hi": 0.17418355138609898,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-dann_t": {
+"mean": 0.12764920553264292,
+"lo": 0.07731496066513244,
+"hi": 0.18017675692284865,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-coral_t": {
+"mean": 0.11830402565886702,
+"lo": 0.07745713409661231,
+"hi": 0.1575819822684427,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-pseudo_t": {
+"mean": 0.20467281914107746,
+"lo": 0.15176301517096943,
+"hi": 0.24478801486220816,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-im_t": {
+"mean": 0.08985364013632335,
+"lo": 0.044398078272446635,
+"hi": 0.13286700034915475,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-clip_adapter_t": {
+"mean": 0.0794432438517166,
+"lo": 0.05424988157229886,
+"hi": 0.10253489618688663,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-transclip_zs": {
+"mean": 0.05318224969480754,
+"lo": 0.022570503410353642,
+"hi": 0.08290462426465045,
+"p_le0": 0.0001,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-transclip_zs_t": {
+"mean": 0.05206384787704641,
+"lo": 0.022528827658416947,
+"hi": 0.08077142829766132,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-transclip_wise": {
+"mean": 0.02608644938270375,
+"lo": -0.005873158246146343,
+"hi": 0.058029323295780706,
+"p_le0": 0.0577,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-tda": {
+"mean": 0.04005948252694367,
+"lo": 0.012179338180162794,
+"hi": 0.06598245807088535,
+"p_le0": 0.0025,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-tda_t": {
+"mean": 0.04155231369016119,
+"lo": 0.01318425925782421,
+"hi": 0.0680275243150408,
+"p_le0": 0.0022,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-mt_adv": {
+"mean": 0.14984061569220677,
+"lo": 0.09488693367439184,
+"hi": 0.20364523881820024,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-mt_adv_t": {
+"mean": 0.16299388246925967,
+"lo": 0.10727084669626666,
+"hi": 0.21988136327902685,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-xview": {
+"mean": 0.3162793148131646,
+"lo": 0.27662398067817595,
+"hi": 0.3507876024096592,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-xview_t": {
+"mean": 0.2621003241831679,
+"lo": 0.22363435092359324,
+"hi": 0.299244946733985,
+"p_le0": 0.0,
+"n_clusters": 64
+},
+"ground>aerial|target|sequence|saga_kappa-saga": {
+"mean": 0.011798173288979785,
+"lo": -0.008743585434378528,
+"hi": 0.030615472565767188,
+"p_le0": 0.1318,
+"n_clusters": 64
+},
+"ground>aerial|aerial_conf|image|saga-wise": {
+"mean": 0.005411773129393116,
+"lo": -0.009874889320650504,
+"hi": 0.020888281083037263,
+"p_le0": 0.2434,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-lp_fused": {
+"mean": 0.13938730009999117,
+"lo": 0.11104151810084749,
+"hi": 0.16834091761392428,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-zeroshot": {
+"mean": 0.03804416078099504,
+"lo": 0.01753081562023245,
+"hi": 0.05846654871173832,
+"p_le0": 0.0001,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-lp_app": {
+"mean": 0.06640396986359975,
+"lo": 0.049400945412989776,
+"hi": 0.08363003538584914,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-teacher": {
+"mean": 0.0,
+"lo": 0.0,
+"hi": 0.0,
+"p_le0": 1.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-src_mlp": {
+"mean": 0.13926834061498874,
+"lo": 0.10649919680065792,
+"hi": 0.17317182767524672,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-dann": {
+"mean": 0.10993204197743411,
+"lo": 0.07099217671605551,
+"hi": 0.15146564541819124,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-coral": {
+"mean": 0.10638241721820085,
+"lo": 0.07088272597870801,
+"hi": 0.15563868991528215,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-pseudo": {
+"mean": 0.32639191762703434,
+"lo": 0.2722335881612182,
+"hi": 0.3623831054193936,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-im": {
+"mean": 0.09329880581298537,
+"lo": 0.05838241423436788,
+"hi": 0.12790494555729148,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-clip_adapter": {
+"mean": 0.16516671906670272,
+"lo": 0.1335583457987425,
+"hi": 0.19740143513685113,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-saga_deep": {
+"mean": 0.20617257548009538,
+"lo": 0.1651084603244125,
+"hi": 0.24181758859217117,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-saga_noadmit": {
+"mean": 0.003655484213180249,
+"lo": -0.010546188563487678,
+"hi": 0.01903111866645754,
+"p_le0": 0.311,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-saga_srcgeo": {
+"mean": 0.06130657322426347,
+"lo": 0.03754267969641757,
+"hi": 0.08554958590029395,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-wise_t": {
+"mean": -0.02000555037737961,
+"lo": -0.033946095400424786,
+"hi": -0.00688329328591674,
+"p_le0": 0.9984,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-lp_fused_t": {
+"mean": 0.1333990645991423,
+"lo": 0.10591973996638238,
+"hi": 0.1619662938296184,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-lp_app_t": {
+"mean": 0.06640396986359975,
+"lo": 0.049400945412989776,
+"hi": 0.08363003538584914,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-src_mlp_t": {
+"mean": 0.13414087179525463,
+"lo": 0.0991002797191874,
+"hi": 0.16835506767390918,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-dann_t": {
+"mean": 0.1171434477069718,
+"lo": 0.08132009856802418,
+"hi": 0.15647268714352228,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-coral_t": {
+"mean": 0.10638241721820085,
+"lo": 0.07088272597870801,
+"hi": 0.15563868991528215,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-pseudo_t": {
+"mean": 0.210345618905131,
+"lo": 0.17770393958421246,
+"hi": 0.24332950964237574,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-im_t": {
+"mean": 0.09047903014066112,
+"lo": 0.05656383613567203,
+"hi": 0.12241115754028171,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-clip_adapter_t": {
+"mean": 0.0823898524373849,
+"lo": 0.05839604044613992,
+"hi": 0.10593720185208896,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-transclip_zs": {
+"mean": 0.04835844683615853,
+"lo": 0.02666081924314551,
+"hi": 0.07072823595385865,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-transclip_zs_t": {
+"mean": 0.04318252237175091,
+"lo": 0.022267254591140005,
+"hi": 0.06450809071531956,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-transclip_wise": {
+"mean": 0.028883093336952825,
+"lo": 0.00881563525185296,
+"hi": 0.04927541874830197,
+"p_le0": 0.0026,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-tda": {
+"mean": 0.03271333516716739,
+"lo": 0.012048641986563132,
+"hi": 0.05314135334091312,
+"p_le0": 0.0015,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-tda_t": {
+"mean": 0.03436133478818455,
+"lo": 0.013449077292246935,
+"hi": 0.05516189848564259,
+"p_le0": 0.0007,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-mt_adv": {
+"mean": 0.17525067764578658,
+"lo": 0.13676981654654727,
+"hi": 0.21758508859683534,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-mt_adv_t": {
+"mean": 0.18747414559313202,
+"lo": 0.14988675602806453,
+"hi": 0.22882301885329928,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-xview": {
+"mean": 0.31383648565061073,
+"lo": 0.2751272221728113,
+"hi": 0.3509736410727386,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-xview_t": {
+"mean": 0.25889184703579493,
+"lo": 0.2202315726081773,
+"hi": 0.30187393274681895,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga-saga_kappa": {
+"mean": 0.0036718411367979266,
+"lo": -0.010847765053706998,
+"hi": 0.01916395436836567,
+"p_le0": 0.3107,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-wise": {
+"mean": 0.0017399319925951895,
+"lo": -0.017522250851384723,
+"hi": 0.020452496375311185,
+"p_le0": 0.4318,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-lp_fused": {
+"mean": 0.13571545896319326,
+"lo": 0.10685340633473334,
+"hi": 0.16379546497315806,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-zeroshot": {
+"mean": 0.03437231964419711,
+"lo": 0.011774316416875097,
+"hi": 0.05664597801121093,
+"p_le0": 0.0019,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-lp_app": {
+"mean": 0.06273212872680183,
+"lo": 0.043217465004930185,
+"hi": 0.08218646841359861,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-teacher": {
+"mean": -0.0036718411367979266,
+"lo": -0.01916395436836568,
+"hi": 0.010847765053706993,
+"p_le0": 0.6893,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-src_mlp": {
+"mean": 0.1355964994781908,
+"lo": 0.10472329759536878,
+"hi": 0.1670801346932416,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-dann": {
+"mean": 0.10626020084063618,
+"lo": 0.06567390466013964,
+"hi": 0.14683453798783755,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-coral": {
+"mean": 0.10271057608140292,
+"lo": 0.06605066182888686,
+"hi": 0.15453542983114002,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-pseudo": {
+"mean": 0.3227200764902364,
+"lo": 0.2657578790765708,
+"hi": 0.3596773228847585,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-im": {
+"mean": 0.08962696467618744,
+"lo": 0.055596555727300975,
+"hi": 0.12224071291320773,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-clip_adapter": {
+"mean": 0.1614948779299048,
+"lo": 0.12764615595264014,
+"hi": 0.19429262767578456,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-saga_deep": {
+"mean": 0.20250073434329746,
+"lo": 0.15932550318543892,
+"hi": 0.23671990573478577,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-saga_noadmit": {
+"mean": -1.6356923617677488e-05,
+"lo": -0.0019506911595643384,
+"hi": 0.0013850197931854287,
+"p_le0": 0.6962,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-saga_srcgeo": {
+"mean": 0.05763473208746554,
+"lo": 0.03421090262046691,
+"hi": 0.08098936329719907,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-wise_t": {
+"mean": -0.023677391514177536,
+"lo": -0.043251952275553826,
+"hi": -0.005106664897172714,
+"p_le0": 0.9941,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-lp_fused_t": {
+"mean": 0.1297272234623444,
+"lo": 0.10209119966576817,
+"hi": 0.15739299331954165,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-lp_app_t": {
+"mean": 0.06273212872680183,
+"lo": 0.043217465004930185,
+"hi": 0.08218646841359861,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-src_mlp_t": {
+"mean": 0.13046903065845666,
+"lo": 0.09924701644675642,
+"hi": 0.1613806890982895,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-dann_t": {
+"mean": 0.11347160657017388,
+"lo": 0.07918450449060999,
+"hi": 0.14921081315265533,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-coral_t": {
+"mean": 0.10271057608140292,
+"lo": 0.06605066182888686,
+"hi": 0.15453542983114002,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-pseudo_t": {
+"mean": 0.20667377776833312,
+"lo": 0.17443721257262532,
+"hi": 0.2402118446761041,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-im_t": {
+"mean": 0.0868071890038632,
+"lo": 0.051604784658242954,
+"hi": 0.1187089723456542,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-clip_adapter_t": {
+"mean": 0.07871801130058698,
+"lo": 0.05114872668529396,
+"hi": 0.10345806030832837,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-transclip_zs": {
+"mean": 0.0446866056993606,
+"lo": 0.020671872653832107,
+"hi": 0.06827276173250946,
+"p_le0": 0.0002,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-transclip_zs_t": {
+"mean": 0.03951068123495298,
+"lo": 0.016284360404172943,
+"hi": 0.062116804770984704,
+"p_le0": 0.0006,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-transclip_wise": {
+"mean": 0.0252112522001549,
+"lo": 0.0022645829623266266,
+"hi": 0.04737349935549698,
+"p_le0": 0.0151,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-tda": {
+"mean": 0.029041494030369465,
+"lo": 0.005676162484954933,
+"hi": 0.05182737321998371,
+"p_le0": 0.0078,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-tda_t": {
+"mean": 0.030689493651386623,
+"lo": 0.008237136918037716,
+"hi": 0.05287614192329246,
+"p_le0": 0.004,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-mt_adv": {
+"mean": 0.1715788365089887,
+"lo": 0.1317212271811689,
+"hi": 0.21661049154796064,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-mt_adv_t": {
+"mean": 0.18380230445633408,
+"lo": 0.14555493829205124,
+"hi": 0.22298629659742444,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-xview": {
+"mean": 0.31016464451381276,
+"lo": 0.2728285199644174,
+"hi": 0.34646825797587355,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-xview_t": {
+"mean": 0.255220005898997,
+"lo": 0.21715320895681892,
+"hi": 0.296747074696164,
+"p_le0": 0.0,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|image|saga_kappa-saga": {
+"mean": -0.0036718411367979266,
+"lo": -0.01916395436836568,
+"hi": 0.010847765053706993,
+"p_le0": 0.6893,
+"n_clusters": 276
+},
+"ground>aerial|aerial_conf|sequence|saga-wise": {
+"mean": 0.005411773129393116,
+"lo": -0.010821665365299823,
+"hi": 0.022325507823819056,
+"p_le0": 0.2719,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-lp_fused": {
+"mean": 0.13938730009999117,
+"lo": 0.10477692031513354,
+"hi": 0.1729157468240281,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-zeroshot": {
+"mean": 0.03804416078099504,
+"lo": 0.014510985407292745,
+"hi": 0.061448148131598754,
+"p_le0": 0.0012,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-lp_app": {
+"mean": 0.06640396986359975,
+"lo": 0.05029571631863987,
+"hi": 0.08305617807668934,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-teacher": {
+"mean": 0.0,
+"lo": 0.0,
+"hi": 0.0,
+"p_le0": 1.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-src_mlp": {
+"mean": 0.13926834061498874,
+"lo": 0.10454409738624806,
+"hi": 0.1744080609378802,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-dann": {
+"mean": 0.10993204197743411,
+"lo": 0.0654247618792676,
+"hi": 0.15340498138965822,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-coral": {
+"mean": 0.10638241721820085,
+"lo": 0.06526377146812436,
+"hi": 0.15690960874146334,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-pseudo": {
+"mean": 0.32639191762703434,
+"lo": 0.26832718933764915,
+"hi": 0.3668370360399332,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-im": {
+"mean": 0.09329880581298537,
+"lo": 0.05712433372567969,
+"hi": 0.12919261344207067,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-clip_adapter": {
+"mean": 0.16516671906670272,
+"lo": 0.13007241248264328,
+"hi": 0.19955856250653176,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-saga_deep": {
+"mean": 0.20617257548009538,
+"lo": 0.16063071484554575,
+"hi": 0.24503872293866394,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-saga_noadmit": {
+"mean": 0.003655484213180249,
+"lo": -0.009660962890259066,
+"hi": 0.01909892331395815,
+"p_le0": 0.3,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-saga_srcgeo": {
+"mean": 0.06130657322426347,
+"lo": 0.03254918094598583,
+"hi": 0.08924467707417545,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-wise_t": {
+"mean": -0.02000555037737961,
+"lo": -0.034134704020901324,
+"hi": -0.006305231554641391,
+"p_le0": 0.9971,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-lp_fused_t": {
+"mean": 0.1333990645991423,
+"lo": 0.1038424230646029,
+"hi": 0.16255959778473822,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-lp_app_t": {
+"mean": 0.06640396986359975,
+"lo": 0.05029571631863987,
+"hi": 0.08305617807668934,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-src_mlp_t": {
+"mean": 0.13414087179525463,
+"lo": 0.09706497287069508,
+"hi": 0.17065636441854717,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-dann_t": {
+"mean": 0.1171434477069718,
+"lo": 0.07556814678962064,
+"hi": 0.15841545107997965,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-coral_t": {
+"mean": 0.10638241721820085,
+"lo": 0.06526377146812436,
+"hi": 0.15690960874146334,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-pseudo_t": {
+"mean": 0.210345618905131,
+"lo": 0.17622409954230067,
+"hi": 0.2445816706782666,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-im_t": {
+"mean": 0.09047903014066112,
+"lo": 0.055692499525501135,
+"hi": 0.12455823800017912,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-clip_adapter_t": {
+"mean": 0.0823898524373849,
+"lo": 0.056100088799228044,
+"hi": 0.1066299008397895,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-transclip_zs": {
+"mean": 0.04835844683615853,
+"lo": 0.023235353432952698,
+"hi": 0.07420630568020327,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-transclip_zs_t": {
+"mean": 0.04318252237175091,
+"lo": 0.01863918706369296,
+"hi": 0.0679328423906958,
+"p_le0": 0.0002,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-transclip_wise": {
+"mean": 0.028883093336952825,
+"lo": 0.004948029058191592,
+"hi": 0.052598182534104906,
+"p_le0": 0.0093,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-tda": {
+"mean": 0.03271333516716739,
+"lo": 0.009345873552270038,
+"hi": 0.05567654522388322,
+"p_le0": 0.003,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-tda_t": {
+"mean": 0.03436133478818455,
+"lo": 0.011796876049570987,
+"hi": 0.056035592154107694,
+"p_le0": 0.0013,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-mt_adv": {
+"mean": 0.17525067764578658,
+"lo": 0.12981158311754362,
+"hi": 0.2222582504841315,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-mt_adv_t": {
+"mean": 0.18747414559313202,
+"lo": 0.14351998659386478,
+"hi": 0.2319096933085061,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-xview": {
+"mean": 0.31383648565061073,
+"lo": 0.2655849293666836,
+"hi": 0.3601697238829851,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-xview_t": {
+"mean": 0.25889184703579493,
+"lo": 0.21205135696000554,
+"hi": 0.308248421306407,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga-saga_kappa": {
+"mean": 0.0036718411367979266,
+"lo": -0.009870563620935557,
+"hi": 0.01917175283527099,
+"p_le0": 0.2991,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-wise": {
+"mean": 0.0017399319925951895,
+"lo": -0.02151369895270488,
+"hi": 0.023285625653871437,
+"p_le0": 0.4591,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-lp_fused": {
+"mean": 0.13571545896319326,
+"lo": 0.10116996225043529,
+"hi": 0.16837533978717464,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-zeroshot": {
+"mean": 0.03437231964419711,
+"lo": 0.006802477035427865,
+"hi": 0.06071981594309132,
+"p_le0": 0.0068,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-lp_app": {
+"mean": 0.06273212872680183,
+"lo": 0.044234726176917705,
+"hi": 0.08077702839414323,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-teacher": {
+"mean": -0.0036718411367979266,
+"lo": -0.01917175283527099,
+"hi": 0.009870563620935552,
+"p_le0": 0.7009,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-src_mlp": {
+"mean": 0.1355964994781908,
+"lo": 0.10219695451012376,
+"hi": 0.16754488999413994,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-dann": {
+"mean": 0.10626020084063618,
+"lo": 0.060806155623331234,
+"hi": 0.14718767509864175,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-coral": {
+"mean": 0.10271057608140292,
+"lo": 0.062408260071983586,
+"hi": 0.15668170778983734,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-pseudo": {
+"mean": 0.3227200764902364,
+"lo": 0.26036283149295236,
+"hi": 0.3648468237838253,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-im": {
+"mean": 0.08962696467618744,
+"lo": 0.0540939134721388,
+"hi": 0.12358685334330016,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-clip_adapter": {
+"mean": 0.1614948779299048,
+"lo": 0.12328472743267772,
+"hi": 0.19689767897602042,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-saga_deep": {
+"mean": 0.20250073434329746,
+"lo": 0.15456813809202502,
+"hi": 0.23903605185195242,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-saga_noadmit": {
+"mean": -1.6356923617677488e-05,
+"lo": -0.001890419095123491,
+"hi": 0.0013982151294642863,
+"p_le0": 0.6925,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-saga_srcgeo": {
+"mean": 0.05763473208746554,
+"lo": 0.02914583400208158,
+"hi": 0.08423290292988869,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-wise_t": {
+"mean": -0.023677391514177536,
+"lo": -0.04543795050584358,
+"hi": -0.0040726574548033,
+"p_le0": 0.9926,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-lp_fused_t": {
+"mean": 0.1297272234623444,
+"lo": 0.10065473275867799,
+"hi": 0.15760740778471558,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-lp_app_t": {
+"mean": 0.06273212872680183,
+"lo": 0.044234726176917705,
+"hi": 0.08077702839414323,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-src_mlp_t": {
+"mean": 0.13046903065845666,
+"lo": 0.09667522624714764,
+"hi": 0.163336265076725,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-dann_t": {
+"mean": 0.11347160657017388,
+"lo": 0.07403037222852464,
+"hi": 0.15163072524442592,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-coral_t": {
+"mean": 0.10271057608140292,
+"lo": 0.062408260071983586,
+"hi": 0.15668170778983734,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-pseudo_t": {
+"mean": 0.20667377776833312,
+"lo": 0.1716175628860392,
+"hi": 0.2404458375356956,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-im_t": {
+"mean": 0.0868071890038632,
+"lo": 0.05193650235009681,
+"hi": 0.11926672886876524,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-clip_adapter_t": {
+"mean": 0.07871801130058698,
+"lo": 0.04953232284118195,
+"hi": 0.10357152626443315,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-transclip_zs": {
+"mean": 0.0446866056993606,
+"lo": 0.01571087960295338,
+"hi": 0.0730892164915831,
+"p_le0": 0.001,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-transclip_zs_t": {
+"mean": 0.03951068123495298,
+"lo": 0.010826266216421451,
+"hi": 0.0669053583267149,
+"p_le0": 0.0035,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-transclip_wise": {
+"mean": 0.0252112522001549,
+"lo": -0.004018606919412407,
+"hi": 0.05244310466885473,
+"p_le0": 0.0445,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-tda": {
+"mean": 0.029041494030369465,
+"lo": 0.0017004749375893584,
+"hi": 0.055250331577848824,
+"p_le0": 0.0178,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-tda_t": {
+"mean": 0.030689493651386623,
+"lo": 0.004138083790757233,
+"hi": 0.055774559909853715,
+"p_le0": 0.0116,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-mt_adv": {
+"mean": 0.1715788365089887,
+"lo": 0.12339996714699258,
+"hi": 0.22090890348907258,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-mt_adv_t": {
+"mean": 0.18380230445633408,
+"lo": 0.13728746416032434,
+"hi": 0.2269743139681116,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-xview": {
+"mean": 0.31016464451381276,
+"lo": 0.26115289023827815,
+"hi": 0.3567561695820629,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-xview_t": {
+"mean": 0.255220005898997,
+"lo": 0.2086689229313424,
+"hi": 0.3050808841388683,
+"p_le0": 0.0,
+"n_clusters": 93
+},
+"ground>aerial|aerial_conf|sequence|saga_kappa-saga": {
+"mean": -0.0036718411367979266,
+"lo": -0.01917175283527099,
+"hi": 0.009870563620935552,
+"p_le0": 0.7009,
+"n_clusters": 93
+}
+}

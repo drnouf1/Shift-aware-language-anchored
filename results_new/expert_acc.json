@@ -1,0 +1,42 @@
+{
+"expacc|aerial>ground|language": [
+0.6260720411663808,
+0.0,
+5
+],
+"expacc|aerial>ground|source": [
+0.6255002858776444,
+0.0,
+5
+],
+"expacc|aerial>ground|target": [
+0.5970268724985706,
+0.006972133187658762,
+5
+],
+"expacc|aerial>ground|acc_hat": [
+0.6198086251937263,
+0.008134938247880374,
+5
+],
+"expacc|ground>aerial|language": [
+0.5795,
+0.0,
+5
+],
+"expacc|ground>aerial|source": [
+0.568,
+0.0,
+5
+],
+"expacc|ground>aerial|target": [
+0.4215,
+0.005733672470589862,
+5
+],
+"expacc|ground>aerial|acc_hat": [
+0.4881102898063812,
+0.008407433510400453,
+5
+]
+}

@@ -1,0 +1,10 @@
+CLIP ViT-B/32 image encoder (frozen) & 87.8\,M & 40 ms per crop & -- \\
+MiDaS v2.1-small depth network (frozen) & 21.3\,M & 230 / 125 ms per UAV / ground image & -- \\
+Geometric descriptor & -- & 0.76 ms per object & -- \\
+\midrule
+SAGA (experts and gate) & 5,180 (+0.27\,M) & 30.5 \textmu s per object & 2.4 s \\
+SAGA teacher (stage 1) & 2,565 (+0.13\,M) & 15.1 \textmu s per object & 1.5 s \\
+Zero-shot + LP-A ensemble & 2,565 & 1.1 \textmu s per object & 1.0 s \\
+Linear probe, all modalities & 5,175 & 1.4 \textmu s per object & 2.6 s \\
+Early fusion network & 663,045 & 6.4 \textmu s per object & 20 s \\
+SAGA deep variant & 663,811 & 85.6 \textmu s per object & 83 s \\

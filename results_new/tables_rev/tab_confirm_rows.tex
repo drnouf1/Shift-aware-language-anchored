@@ -1,0 +1,19 @@
+Zero-shot CLIP (language anchors) & 59.0$\pm$0.0 & 4.5 & 57.6 & 65.5$\pm$0.0 & 3.6 & 70.3 & 86.8$\pm$0.0 & 10.0 \\
+Linear probe, appearance (LP-A) (tuned) & 56.2$\pm$0.0 & 13.1 & 54.5 & 70.3$\pm$0.0 & 8.2 & 71.7 & 83.7$\pm$0.0 & 9.6 \\
+Linear probe, all modalities (LP-AG) (tuned) & 49.5$\pm$0.0 & 27.4 & 48.2 & 74.3$\pm$0.0 & 6.2 & 75.3 & 79.7$\pm$0.0 & 3.8 \\
+Zero-shot + LP-A ensemble & 62.3$\pm$0.0 & 2.7 & 60.7 & 69.8$\pm$0.0 & 2.0 & 72.4 & 87.3$\pm$0.0 & 5.5 \\
+Zero-shot + LP-A ensemble (tuned) & \textbf{64.9$\pm$0.0} & 3.3 & 61.7 & 70.2$\pm$0.0 & 4.2 & 73.6 & 87.2$\pm$0.0 & 5.3 \\
+Residual CLIP adapter (tuned) & 54.6$\pm$0.8 & 15.6 & 54.0 & 72.0$\pm$1.6 & 4.4 & 69.8 & 80.9$\pm$0.6 & 4.2 \\
+Early fusion, source only (tuned) & 49.4$\pm$1.1 & 27.7 & 48.1 & 67.8$\pm$2.1 & 4.9 & 71.9 & 79.0$\pm$0.9 & 4.2 \\
+Early fusion + Deep CORAL (tuned) & 52.2$\pm$1.9 & 20.7 & 50.1 & 57.0$\pm$5.5 & 14.0 & 63.8 & 71.3$\pm$2.2 & 10.3 \\
+Early fusion + DANN (tuned) & 51.1$\pm$1.5 & 26.2 & 49.2 & 56.8$\pm$4.0 & 15.7 & 63.9 & 70.4$\pm$2.5 & 11.3 \\
+Early fusion + information maximisation (tuned) & 53.8$\pm$0.8 & 35.4 & 53.0 & 61.3$\pm$1.1 & 16.0 & 65.0 & 74.5$\pm$2.0 & 5.8 \\
+TransCLIP (zero-shot transduction) (tuned) & 58.5$\pm$0.0 & 4.6 & 56.8 & 67.2$\pm$0.0 & 4.3 & 70.3 & 86.5$\pm$0.0 & 13.7 \\
+TransCLIP on the zero-shot + LP-A ensemble & 60.0$\pm$0.0 & 8.4 & 59.4 & 67.6$\pm$0.0 & 4.4 & 71.6 & \textbf{87.4$\pm$0.0} & 8.3 \\
+TDA (training-free dynamic adapter) (tuned) & 59.4$\pm$0.1 & 3.6 & 57.8 & 64.2$\pm$0.4 & 3.6 & 69.8 & 86.2$\pm$0.1 & 13.3 \\
+Mean teacher + adversarial alignment (tuned) & 44.1$\pm$1.4 & 39.5 & 45.7 & 68.9$\pm$1.7 & 5.0 & 69.2 & 84.2$\pm$1.6 & 3.0 \\
+Cross-view contrastive VLM adapter (tuned) & 37.0$\pm$1.6 & 40.1 & 35.8 & 64.4$\pm$1.2 & 5.1 & 53.5 & 83.1$\pm$0.3 & 4.7 \\
+SAGA teacher (stage 1) & 62.9$\pm$0.0 & 5.5 & 60.8 & 72.1$\pm$0.0 & 3.3 & 74.2 & 87.1$\pm$0.0 & 3.5 \\
+SAGA, submitted admission rule & 62.9$\pm$0.0 & 5.5 & 60.8 & \textbf{76.4$\pm$1.2} & 6.0 & 78.2 & 87.2$\pm$0.2 & 5.8 \\
+SAGA-$\kappa$, revised admission rule & 62.5$\pm$0.3 & 5.9 & 62.0 & \textbf{76.4$\pm$1.2} & 5.9 & 78.3 & 87.3$\pm$0.2 & 5.8 \\
+Target oracle (supervised on target) & 70.2$\pm$0.4 & 2.6 & 72.1 & 88.7$\pm$0.8 & 32.3 & 93.4 & 68.8$\pm$0.9 & 11.7 \\

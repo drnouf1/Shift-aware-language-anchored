@@ -1,0 +1,22 @@
+{
+ "clip_ms_per_crop": 40.186092257499695,
+ "clip_params_M": 87.849216,
+ "midas_ms_per_image_uav": 230.19261360168457,
+ "midas_ms_per_image_ground": 124.97830390930176,
+ "midas_params_M": 21.320545,
+ "descriptor_ms_per_object": 0.7552671432495117,
+ "saga_us_per_object": 30.506718197345098,
+ "saga_params": 5180,
+ "teacher_us_per_object": 15.089256049611125,
+ "teacher_params": 2565,
+ "wise_us_per_object": 1.1192086948447848,
+ "wise_params": 2565,
+ "lp_fused_us_per_object": 1.4229685959871414,
+ "lp_fused_params": 5175,
+ "src_mlp_us_per_object": 6.405176243055927,
+ "src_mlp_params": 663045,
+ "saga_deep_us_per_object": 85.64634234059622,
+ "saga_deep_params": 663811,
+ "saga_gate_stats": 273003,
+ "teacher_gate_stats": 133889
+}
